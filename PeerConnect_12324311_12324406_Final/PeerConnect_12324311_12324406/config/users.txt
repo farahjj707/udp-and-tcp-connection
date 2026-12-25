@@ -1,0 +1,8 @@
+# PeerConnect - Farah Jaber (12324311), Tala Jaber (12324406)
+# Demo accounts (salted SHA-256 hashes, no plaintext). Format: user:salt:hash
+# Demo passwords for classroom testing only: see README.md
+alice:2265bb7754319e71:626a87a3144c6beadadcff2819caf744d161e6d8b2b7c5d06f5ed09f7ea55f8f
+bob:a4789a8c129b5fb9:af006723ee516fee93396f998beed52143fa21af939e29a380b8775a754adb21
+carol:19a341c3919975b0:c17d876989eb5ffb528de50f31566173fe6db34dbf4ae560f0584cc2a0e60427
+dave:0eb85c7e4575405a:39556f726bd339b6c011fcf13aa3a1093af598752fabdfdd479ad684804bcf94
+erin:2405331fc35c87f5:a711a7fde7b6fe4d1d348f2e9410f522e85dbeb540896c5c5bc17faf9f1af7e4
