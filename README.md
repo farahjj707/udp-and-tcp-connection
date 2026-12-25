@@ -36,3 +36,21 @@ The project was developed for the Computer Networks course to demonstrate socket
 ## Academic Project
 
 Computer Engineering – Computer Networks Course.
+
+## Network architecture
+
+![PeerConnect communication model](docs/architecture.svg)
+
+### Automated tests
+
+GitHub Actions compiles the server and client and runs a loopback test with an isolated test account, testing escaping, login and heartbeat. For local execution, use Java 21:
+```sh
+mkdir -p build
+javac -d build "PeerConnect_12324311_12324406_Final/PeerConnect_12324311_12324406"/client/*.java "PeerConnect_12324311_12324406_Final/PeerConnect_12324311_12324406"/server/*.java tests/NetworkSmokeTest.java
+java -Djava.awt.headless=true -cp build NetworkSmokeTest
+```
+
+Example existing application screenshot (local demo):
+![Server application demo](PeerConnect_12324311_12324406_Final/PeerConnect_12324311_12324406/screenshots/17_server_gui_started.png)
+
+Demo account files and plaintext TCP credentials are for local educational use. Do not reuse real passwords or expose the demo server to the public Internet without transport encryption, rate limiting and hardened authentication.

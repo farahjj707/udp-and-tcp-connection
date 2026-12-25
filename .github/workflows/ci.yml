@@ -1,0 +1,26 @@
+name: CI
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  build-test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+      - name: Compile and test login, framing and heartbeat
+        run: |
+          mkdir -p build
+          javac -d build "PeerConnect_12324311_12324406_Final/PeerConnect_12324311_12324406"/client/*.java "PeerConnect_12324311_12324406_Final/PeerConnect_12324311_12324406"/server/*.java tests/NetworkSmokeTest.java
+          java -Djava.awt.headless=true -cp build NetworkSmokeTest
+      - uses: actions/upload-artifact@v4
+        with:
+          name: peerconnect-classes
+          path: build/
